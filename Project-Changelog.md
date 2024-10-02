@@ -9,6 +9,8 @@ Added Movement:
 Added Interaction system
 * E to interact
 
+Added steps sound for player movement
+
 ## Level
 Started Gray boxing Lvl 1
 
@@ -19,3 +21,12 @@ Chambers completed:
 * P1-2-3
 * P1-4
 * P3-4
+
+## Textures
+Added textures:
+* Button signs
+* Button Colors
+* Door Colors
+* C3 Floor
+* Exit Sign
+* C4 Floor
