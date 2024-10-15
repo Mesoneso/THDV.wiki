@@ -1,3 +1,12 @@
+# Version 0.1.2
+## Level
+Continued C5
+## UI
+Added "Press E to interact" to all current buttons
+Started Pause Screen
+
+***
+
 # Version 0.1.1
 ## Level
 started C5
