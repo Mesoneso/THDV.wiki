@@ -1,3 +1,10 @@
+# Version 0.1.3
+## UI
+Pause menu added
+## Design
+Scriptable Objects added
+***
+
 # Version 0.1.2
 ## Level
 Continued C5
