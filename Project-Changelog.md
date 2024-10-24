@@ -2,9 +2,9 @@
 ## Gameplay
 * Beholder system polished
 ## Level
-*C7 finished
-*C1 updated
-*C3 button logic updated
+* C7 finished
+* C1 updated
+* C3 button logic updated
 
 ***
 
