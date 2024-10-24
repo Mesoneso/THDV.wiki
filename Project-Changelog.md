@@ -1,42 +1,45 @@
 # Version 0.1.4
+
 ## UI
-Player in-game UI added
+* Player in-game UI added
 ## Gameplay
-Player HP system added
-Beholder added
+* Player HP system added
+* Beholder added
 
 ***
 
 # Version 0.1.3
+
 ## UI
-Pause menu added
+* Pause menu added
 ## Design
-Scriptable Objects added
+* Scriptable Objects added
 
 ***
 
 # Version 0.1.2
 ## Level
-Continued C5
+* Continued C5
 ## UI
-Added "Press E to interact" to all current buttons
-Started Pause Screen
+* Added "Press E to interact" to all current buttons
+* Started Pause Screen
 
 ***
 
 # Version 0.1.1
+
 ## Level
-started C5
+* started C5
 
 ## UI
-Started experimenting with UI
+* Started experimenting with UI
 
 ***
 
 # Version 0.1.0
 
 ## Player
-Added Movement:
+* Added Movement:
 * WASD to move
 * SHIFT to Run
 * SPACE to jump
