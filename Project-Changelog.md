@@ -1,8 +1,18 @@
+# Version 0.1.4
+## UI
+Player in-game UI added
+## Gameplay
+Player HP system added
+Beholder added
+
+***
+
 # Version 0.1.3
 ## UI
 Pause menu added
 ## Design
 Scriptable Objects added
+
 ***
 
 # Version 0.1.2
