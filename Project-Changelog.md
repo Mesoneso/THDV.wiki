@@ -1,3 +1,9 @@
+# Version 0.1.6
+## UI
+* Player in-game UI updated
+
+***
+
 # Version 0.1.5
 ## Gameplay
 * Beholder system polished
