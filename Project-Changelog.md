@@ -1,6 +1,12 @@
 # Version 0.1.6
 ## UI
 * Player in-game UI updated
+## Level
+* C8 started
+* C4 button logic fixed
+* Layout modified
+## Gameplay
+* Re-spawn system added
 
 ***
 
