@@ -2,7 +2,7 @@
 ## Level
 * C8 finished
 * C5 finished
-* c6 started
+* C6 started
 ## Gameplay
 * NPCs system started
 
