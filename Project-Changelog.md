@@ -1,3 +1,9 @@
+# Version 0.1.7
+## Level
+* C8 finished
+* C5 finished
+* c6 started
+
 # Version 0.1.6
 ## UI
 * Player in-game UI updated
