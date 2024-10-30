@@ -1,4 +1,4 @@
-# Version 0.1.7
+# Version 0.8.0
 ## Level
 * C8 finished
 * C5 finished
@@ -8,7 +8,7 @@
 
 ***
 
-# Version 0.1.6
+# Version 0.7.0
 ## UI
 * Player in-game UI updated
 ## Level
@@ -20,7 +20,7 @@
 
 ***
 
-# Version 0.1.5
+# Version 0.6.0
 ## Gameplay
 * Beholder system polished
 ## Level
@@ -30,7 +30,7 @@
 
 ***
 
-# Version 0.1.4
+# Version 0.5.0
 
 ## UI
 * Player in-game UI added
@@ -40,7 +40,7 @@
 
 ***
 
-# Version 0.1.3
+# Version 0.4.0
 
 ## UI
 * Pause menu added
@@ -49,7 +49,7 @@
 
 ***
 
-# Version 0.1.2
+# Version 0.3.0
 ## Level
 * Continued C5
 ## UI
@@ -58,7 +58,7 @@
 
 ***
 
-# Version 0.1.1
+# Version 0.2.0
 
 ## Level
 * started C5
