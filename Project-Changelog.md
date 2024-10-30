@@ -8,7 +8,7 @@
 * Added signs
 ## UX
 * Added MainMenu
-* Started "exit to main menu" button
+* Added "exit to main menu" button
 
 ***
 
