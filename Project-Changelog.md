@@ -1,3 +1,17 @@
+# Version 0.9.0
+## Level
+* C3 modified
+## Gameplay
+* NPC: MORIMAR added
+* Dialogue added
+* Morimar trigger added
+* Added signs
+## UX
+* Added MainMenu
+* Started "exit to main menu" button
+
+***
+
 # Version 0.8.0
 ## Level
 * C8 finished
