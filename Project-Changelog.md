@@ -1,6 +1,7 @@
 # Version 0.10.0
 ## Level
 * C9 added
+* C2 modified
 ## Gameplay
 * Trampolines added
 ***
