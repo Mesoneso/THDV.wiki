@@ -9,6 +9,12 @@
 ## UX
 * Added MainMenu
 * Added "exit to main menu" button
+* Fixed Collision bug
+## Level
+Added textures:
+* C4
+* C3
+* P1-2-3
 
 ***
 
