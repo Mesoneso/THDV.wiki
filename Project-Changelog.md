@@ -1,6 +1,7 @@
 # Version 0.11.0
 ## Gameplay
 * Morimar modified
+* EL HERALDO added
 
 ***
 
