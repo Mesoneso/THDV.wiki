@@ -1,9 +1,17 @@
+# Version 0.11.0
+## Gameplay
+* Morimar modified
+
+***
+
 # Version 0.10.0
 ## Level
 * C9 added
 * C2 modified
+* C3 modified
 ## Gameplay
 * Trampolines added
+
 ***
 
 # Version 0.9.0
