@@ -1,4 +1,10 @@
 # Version 0.11.0
+## Level
+* C2 modified (Now respawning in the end puzzle is not awful)
+
+***
+
+# Version 0.11.0
 ## Gameplay
 * Morimar modified
 * EL HERALDO added
