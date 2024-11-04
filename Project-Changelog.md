@@ -1,3 +1,9 @@
+# Version 0.13.0
+## Level
+* C5 textures added
+
+***
+
 # Version 0.12.0
 ## Level
 * C2 modified (Now respawning in the end puzzle is not awful)
