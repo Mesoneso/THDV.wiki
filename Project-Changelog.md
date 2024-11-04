@@ -1,4 +1,4 @@
-# Version 0.11.0
+# Version 0.12.0
 ## Level
 * C2 modified (Now respawning in the end puzzle is not awful)
 
