@@ -1,3 +1,13 @@
+# Version 0.14.0
+## Gameplay
+* Sockets (collectable) added
+## Level
+* Socket Chamber added
+## UI
+* Socket counter added 
+
+***
+
 # Version 0.13.0
 ## Level
 * C5 textures added
