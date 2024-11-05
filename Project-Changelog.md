@@ -1,3 +1,10 @@
+# Version 0.15.0
+## Gameplay
+* Modified Sockets door text
+* Modified Sphinx text
+
+***
+
 # Version 0.14.0
 ## Gameplay
 * Sockets (collectable) added
