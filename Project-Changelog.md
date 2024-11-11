@@ -1,11 +1,11 @@
-# Version 0.15.0
+# Version 0.2.0
 ## Gameplay
 * Modified Sockets door text
 * Modified Sphinx text
 
 ***
 
-# Version 0.14.0
+# Version 0.1.13
 ## Gameplay
 * Sockets (collectable) added
 ## Level
@@ -15,26 +15,26 @@
 
 ***
 
-# Version 0.13.0
+# Version 0.1.12
 ## Level
 * C5 textures added
 
 ***
 
-# Version 0.12.0
+# Version 0.1.11
 ## Level
 * C2 modified (Now respawning in the end puzzle is not awful)
 
 ***
 
-# Version 0.11.0
+# Version 0.1.10
 ## Gameplay
 * Morimar modified
 * EL HERALDO added
 
 ***
 
-# Version 0.10.0
+# Version 0.1.9
 ## Level
 * C9 added
 * C2 modified
@@ -44,7 +44,7 @@
 
 ***
 
-# Version 0.9.0
+# Version 0.1.8
 ## Level
 * C3 modified
 ## Gameplay
@@ -64,7 +64,7 @@ Added textures:
 
 ***
 
-# Version 0.8.0
+# Version 0.1.7
 ## Level
 * C8 finished
 * C5 finished
@@ -74,7 +74,7 @@ Added textures:
 
 ***
 
-# Version 0.7.0
+# Version 0.1.6
 ## UI
 * Player in-game UI updated
 ## Level
@@ -86,7 +86,7 @@ Added textures:
 
 ***
 
-# Version 0.6.0
+# Version 0.1.5
 ## Gameplay
 * Beholder system polished
 ## Level
@@ -96,7 +96,7 @@ Added textures:
 
 ***
 
-# Version 0.5.0
+# Version 0.1.4
 
 ## UI
 * Player in-game UI added
@@ -106,7 +106,7 @@ Added textures:
 
 ***
 
-# Version 0.4.0
+# Version 0.1.3
 
 ## UI
 * Pause menu added
@@ -115,7 +115,7 @@ Added textures:
 
 ***
 
-# Version 0.3.0
+# Version 0.1.2
 ## Level
 * Continued C5
 ## UI
@@ -124,7 +124,7 @@ Added textures:
 
 ***
 
-# Version 0.2.0
+# Version 0.1.1
 
 ## Level
 * started C5
